@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm G. Samuel
 
-<!--
-**gaddesamuel8-jpg/gaddesamuel8-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech 2nd Year Student in **Electronics and Communication Engineering (ECE)**.
 
-Here are some ideas to get you started:
+📍 From Ongole, Andhra Pradesh, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Passionate about technology, innovation, and problem-solving.
+- Interested in Embedded Systems, Internet of Things (IoT), and Python Programming.
+- Exploring new technologies and developing practical engineering projects.
+- Interested in electronics, communication systems, and software development.
+- Always eager to learn new skills and improve my technical knowledge.
+
+## 💻 Technical Interests
+- Python Programming
+- Internet of Things (IoT)
+- Embedded Systems
+- Arduino and Microcontrollers
+- Electronics and Communication
+
+## 🔭 Current Project
+**IoT-Based Automatic Battery Thermal Management System for Electric Vehicles**
+
+Developing an IoT-based system to monitor battery temperature and improve the safety and performance of electric vehicle batteries.
+
+## 🎯 My Goal
+To become a skilled engineer, develop innovative solutions, and contribute to the world of technology.
+
+## 🤝 Connect With Me
+- GitHub: [Your GitHub Profile](https://github.com/)
+- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/)
+
+**"Learning Today, Innovating Tomorrow!"**
